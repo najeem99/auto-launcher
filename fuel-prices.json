@@ -15,7 +15,15 @@
       "diesel": 4.75,
       "source": "Khaleej Times",
       "url": "https://www.khaleejtimes.com/business/energy/uae-petrol-diesel-prices-november-2026-announced"
+    },
+    "2026-12": {
+      "super98": 3.28,
+      "special95": 3.16,
+      "eplus91": 3.09,
+      "diesel": 4.24,
+      "source": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/business/energy/uae-petrol-diesel-prices-december-2026-announced"
     }
   },
-  "updated": "2026-11-12T03:39:41Z"
+  "updated": "2026-11-30T08:49:34Z"
 }
